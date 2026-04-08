@@ -1,6 +1,6 @@
 import { Task } from "../types/task";
 
-const API_URL = "http://10.10.151.174:3000/todos";
+const API_URL = "http://192.168.1.78:3000/todos";
 
 export const getTasks = async (): Promise<Task[]> => {
   const res = await fetch(API_URL);
